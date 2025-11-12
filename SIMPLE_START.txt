@@ -1,0 +1,71 @@
+========================================
+  SIMPLE MANUAL STARTUP INSTRUCTIONS
+========================================
+
+STEP 1: Open PowerShell Terminal #1 (Backend)
+----------------------------------------------
+1. Press Windows Key
+2. Type "PowerShell"
+3. Open Windows PowerShell
+4. Copy and paste these commands ONE BY ONE:
+
+cd C:\Users\DELL\OneDrive\Desktop\ddd\backend
+.\venv\Scripts\Activate.ps1
+python main.py
+
+5. Wait until you see "Uvicorn running on http://0.0.0.0:8000"
+6. KEEP THIS WINDOW OPEN!
+
+
+STEP 2: Open PowerShell Terminal #2 (Frontend)
+-----------------------------------------------
+1. Press Windows Key again
+2. Type "PowerShell"
+3. Open ANOTHER Windows PowerShell window
+4. Copy and paste these commands ONE BY ONE:
+
+cd C:\Users\DELL\OneDrive\Desktop\ddd\frontend
+npm run dev
+
+5. Wait until you see "Ready - started server on 0.0.0.0:3000"
+6. KEEP THIS WINDOW OPEN!
+
+
+STEP 3: Open Browser
+---------------------
+1. Open your web browser (Chrome/Edge)
+2. Go to: http://localhost:3000
+3. The website should load!
+
+
+========================================
+  TROUBLESHOOTING
+========================================
+
+If you get "Model provider unreachable":
+1. Make sure BOTH PowerShell windows are still open
+2. Check Terminal #1 shows backend is running
+3. Press Ctrl+Shift+Delete in browser
+4. Clear "Cached images and files"
+5. Press Ctrl+F5 to hard refresh the page
+
+
+To STOP the website:
+1. Go to Terminal #1 (Backend)
+2. Press Ctrl+C
+3. Go to Terminal #2 (Frontend)
+4. Press Ctrl+C
+5. Close both windows
+
+
+========================================
+  QUICK TEST
+========================================
+
+Test if backend is running:
+- Open browser: http://127.0.0.1:8000/health
+- Should show: {"status":"healthy","message":"API is running"}
+
+Test if frontend is running:
+- Open browser: http://localhost:3000
+- Should show the website homepage
